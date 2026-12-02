@@ -1,0 +1,104 @@
+---
+import Iterations from "../../components/Iterations.astro";
+import Layout from "../../layouts/Layout.astro";
+---
+
+<Layout title="⛱️ Shodo Code Retreat Décembre 2026 ⛩️">
+    <main>
+        <h1>⛱️ Shodo Code Retreat Décembre 2026 ⛩️</h1>
+        <section class="section">
+            <h3>Agenda</h3>
+            <table class="w-full border-collapse text-start table-auto border">
+                <tr>
+                    <td>🕓 9h-9h30</td>
+                    <td>Accueil & Petit déjeuner</td>
+                </tr>
+                <tr>
+                    <td>🕓 9h30-10h30</td>
+                    <td>Itération 1</td>
+                </tr>
+                <tr>
+                    <td>🕓 10h30-11h30</td>
+                    <td>Itération 2</td>
+                </tr>
+                <tr>
+                    <td>🕓 11h30-12h30</td>
+                    <td>Itération 3</td>
+                </tr>
+                <tr>
+                    <td>🕓 12h30-14h</td>
+                    <td>Miam</td>
+                </tr>
+                <tr>
+                    <td>🕓 14h-15h</td>
+                    <td>Itération 4</td>
+                </tr>
+                <tr>
+                    <td>🕓 15h-16h</td>
+                    <td>Itération 5</td>
+                </tr>
+                <tr>
+                    <td>🕓 16h-17h</td>
+                    <td>Itération 6</td>
+                </tr>
+                <tr>
+                    <td>🕓 17h-17h30</td>
+                    <td>Debrief et conclusion de la journée</td>
+                </tr>
+            </table>
+        </section>
+        <section class="section">
+            <h3>Kata</h3>
+            <a href="/kata/game-of-life" class="underline decoration-shodo-accent italic">Game of Life</a>
+        </section>
+        <section class="section">
+            <h3>Déroulé de la journée :</h3>
+            <p>À chaque itération :</p>
+            <ul class="list-disc pl-12">
+                <li>Vous devez changer de pair</li>
+                <li>Vous choisissez le langage que vous voulez utiliser</li>
+                <li>Vous appliquez la ou les contraintes de l'itération</li>
+            </ul>
+            <p>A la fin de chaque itération vous devez jeter votre code</p>
+        </section>
+        <section class="section">
+            <h3>Iterations</h3>
+            <Iterations number={1} rules={['tdd', 'pair-programming']} />
+            <p>🎯 Objectif : découvrir le kata</p>
+            <Iterations number={2} rules={['no-primitive', 'strong-pair']} />
+            <Iterations number={3} rules={['immutable-code', 'une-main']} />
+            <Iterations number={4} rules={['no-if', 'yes-and']} />
+            <Iterations number={5} rules={['git-gamble', 'code-swap', 'silent-pair']} />
+            <Iterations number={6} rules={['outside-in', 'ping-pong-pair']} />
+        </section>
+    </main>
+</Layout>
+
+<style>
+    td {
+        @apply text-start;
+        @apply border-t border-primary-200 dark:border-primary-800;
+        @apply p-4;
+    }
+
+    .section {
+        @apply border border-primary-200 dark:border-primary-800;
+        @apply rounded-lg;
+        @apply shadow-lg dark:shadow-primary-900;
+        @apply p-6;
+        @apply flex;
+        @apply flex-col;
+        @apply items-start;
+        @apply gap-4;
+        @apply w-full;
+        @apply bg-shodo-light dark:bg-shodo-dark/80;
+    }
+
+    h3 {
+        @apply z-20;
+        @apply m-0;
+        @apply text-xl;
+        @apply font-bold;
+        @apply text-shodo-dark dark:text-shodo-light;
+    }
+</style>
